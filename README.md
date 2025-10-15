@@ -14,6 +14,17 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I’m a software engineering student from University of Malaya (UM). My GitHub profile reflects my ongoing journey to integrate innovative technologies with sustainable practices in software engineering.
+I’m a software engineering student from University of Malaya (UM). My GitHub profile reflects my ongoing journey in software development.
 
-Scala[https://camo.githubusercontent.com/819eccea62d9663c575cf32fd40013860ba215fbf51fe90cd966a6aaf2662316/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f7363616c612d2532334443333232462e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d7363616c61266c6f676f436f6c6f723d7768697465]
+## 🧑‍💻 Languages
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-orange?style=for-the-badge&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+---
+
+## 🧩 Frameworks, Platforms and Libraries
+![Spring Boot](https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
