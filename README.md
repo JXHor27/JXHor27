@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I’m a software engineering student from University of Malaya (UM). My GitHub profile reflects my ongoing journey to integrate innovative technologies with sustainable practices in software engineering.
+
+Scala[https://camo.githubusercontent.com/819eccea62d9663c575cf32fd40013860ba215fbf51fe90cd966a6aaf2662316/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f7363616c612d2532334443333232462e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d7363616c61266c6f676f436f6c6f723d7768697465]
